@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-16T18:19:05.406994+00:00",
+  "target_directory": "sample_target",
+  "file_count": 2,
+  "files": {
+    "app.conf": {
+      "sha256": "eb3edefa5ae34bef2705155224791ef75cf6fc9bcee193d73ea59c1c31045a1f",
+      "size_bytes": 39,
+      "modified_utc": "2026-12-16T18:15:19.810864+00:00"
+    },
+    "config.ini": {
+      "sha256": "fe277865f9189d2809f34674d60144cc49ff09192618667c16e7bc3f0499c2be",
+      "size_bytes": 35,
+      "modified_utc": "2026-12-16T18:15:04.557667+00:00"
+    }
+  }
+}
